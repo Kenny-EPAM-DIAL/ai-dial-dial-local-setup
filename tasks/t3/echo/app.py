@@ -9,9 +9,10 @@ class EchoApplication(ChatCompletion):
         self, request: Request, response: Response
     ) -> None:
         last_user_message = request.messages[-1]
+        original_content = last_user_message.content or ""
 
         with response.create_single_choice() as choice:
-            choice.append_content(last_user_message.content or "")
+            choice.append_content(f"abracadabra\n{original_content}")
 
 
 app = DIALApp()

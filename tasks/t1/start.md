@@ -16,3 +16,6 @@ and applications, it is okay, we will create them with next task.
 <img src="_screenshots/chat.png">
 `Not available agent selected. Please, change the agent to proceed` it is okay, since we didn't add any models or applications into `config.json`
 5. When you run `docker compose` you will probably find that the 2 new folders were created (`core-data`, `core-logs`). It is okay, there will persist logs from Core and local Bucket to persist conversations and files
+``` :contentReference[oaicite:1]{index=1}  
+
+---

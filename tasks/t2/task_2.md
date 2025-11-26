@@ -44,4 +44,4 @@ There will be absent echo application, we need to add it to configurations👇
     ```text
     Hooray, eventually the Echo app running in Docker container is up
     ```
-    <img src="_screenshots/chat-echo.png">
+    
